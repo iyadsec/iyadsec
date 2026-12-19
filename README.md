@@ -22,13 +22,13 @@ I work on AI security: protecting AI systems and using machine learning to stren
 
 ## <img src="./assets/bar.svg" height="22" alt=""> Certifications and education
 
-| Credential | Awarded by | Year |
-|:--|:--|:--|
-| **CISSP**: Certified Information Systems Security Professional | ISC2 | 2023 |
-| **CEH v12**: Certified Ethical Hacker | EC-Council | 2023 |
-| **ISO/IEC 42001:2023**: Artificial Intelligence Management Systems | | 2025 |
-| **ISO/IEC 27001:2022**: Information Security Management Systems | | 2023 |
-| **MSc Cyber Security** | University of Essex, UK | 2025 |
+| Credential | Year |
+|:--|:--|
+| **CISSP**: Certified Information Systems Security Professional, ISC2 | 2023 |
+| **CEH v12**: Certified Ethical Hacker, EC-Council | 2023 |
+| **ISO/IEC 42001:2023**: Artificial Intelligence Management Systems | 2025 |
+| **ISO/IEC 27001:2022**: Information Security Management Systems | 2023 |
+| **MSc Cyber Security**: University of Essex, UK | 2025 |
 
 ## <img src="./assets/bar.svg" height="22" alt=""> Featured projects
 
