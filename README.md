@@ -20,6 +20,12 @@ I work on AI security: protecting AI systems and using machine learning to stren
 
 **Interests**<br>AI security, threat intelligence, cybersecurity defense and incident response.
 
+## <img src="./assets/bar.svg" height="22" alt=""> Blog
+
+I write about cybersecurity from a CISO's point of view at **[iyadatieh.com](https://iyadatieh.com/)**.
+
+**Latest:** [Zero Trust starts with access decisions, not products](https://iyadatieh.com/posts/zero-trust-access-decisions/)<br>What Zero Trust means in practice, where to start, and how to tell whether it is working.
+
 ## <img src="./assets/bar.svg" height="22" alt=""> Certifications and education
 
 | Credential | Year |
