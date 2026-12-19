@@ -16,7 +16,7 @@ I work on AI security: protecting AI systems and using machine learning to stren
 
 **Research**<br>AI security, including PhD research on detecting coordinated attacks across connected vehicles.
 
-**Work**<br>Chief Information Security Officer (CISO) at a Kuwait-based company.
+**Day job**<br>Chief Information Security Officer (CISO) at a Kuwait-based company, working across IAM, EDR, SOAR, ZTNA, SASE and cloud security.
 
 **Interests**<br>AI security, threat intelligence, cybersecurity defense and incident response.
 
