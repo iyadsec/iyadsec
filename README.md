@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.png" alt="Iyad Atieh, cybersecurity researcher: AI security, threat intelligence and cyber defense" width="100%">
+<img src="./assets/banner-ai-security.png" alt="Iyad Atieh, cybersecurity researcher: AI security, threat intelligence and cyber defense" width="100%">
 
 # Hi, I'm Iyad
 
