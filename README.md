@@ -16,9 +16,9 @@ I build and test machine learning systems that detect coordinated cyberattacks a
 
 **Research**<br>PhD research on fleet-level intrusion detection: deciding whether anomalies seen in separate vehicles belong to the same attack campaign.
 
-**Work**<br>Cybersecurity at Secai, based in Kuwait.
+**Work**<br>Chief Information Security Officer (CISO) at a Kuwait-based company.
 
-**Interests**<br>AI security, graph neural networks, CAN bus security, cyber defence and threat intelligence.
+**Interests**<br>Threat intelligence, cybersecurity defense and incident response.
 
 ## <img src="./assets/bar.svg" height="22" alt=""> Featured projects
 
