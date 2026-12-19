@@ -1,7 +1,7 @@
-name: Update stats cards
+name: Update stats and latest article
 
-# Rebuilds the README stats cards from public GitHub data and commits them
-# only when they change. No third-party actions beyond actions/checkout.
+# Rebuilds the README stats cards from public GitHub data, puts the newest
+# iyadatieh.com article in the README, and commits only when they change. No third-party actions beyond actions/checkout.
 
 on:
   schedule:
@@ -11,6 +11,7 @@ on:
     branches: [main]
     paths:
       - scripts/stats_cards.py
+      - scripts/latest_article.py
       - .github/workflows/stats-cards.yml
 
 permissions:
@@ -29,11 +30,13 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 scripts/stats_cards.py
+      - name: Update the latest article
+        run: python3 scripts/latest_article.py
       - name: Commit changes
         run: |
-          git add assets/stats
+          git add assets/stats README.md
           git diff --staged --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Refresh stats cards"
+          git commit -m "Refresh stats and latest article"
           git push
