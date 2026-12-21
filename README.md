@@ -25,7 +25,7 @@ I work on AI security: protecting AI systems and using machine learning to stren
 I write about cybersecurity from a CISO's point of view at **[iyadatieh.com](https://iyadatieh.com/)**.
 
 <!-- latest-article:start -->
-**Latest:** [What a CISO should know about securing AI agents](https://iyadatieh.com/posts/securing-ai-agents-ciso/)<br>An AI agent can read your data, be misled by what it reads, and act on the result. Here is how to limit the damage.
+**Latest:** [ARTEX: how AI-driven attacks work, and where to stop them](https://iyadatieh.com/posts/artex-ai-driven-attacks/)<br>ARTEX automates familiar attacks at machine speed. Here is how it is built, what attackers do with it, and which controls matter most.
 <!-- latest-article:end -->
 
 ## <img src="./assets/bar.svg" height="22" alt=""> Certifications and education
