@@ -25,7 +25,7 @@ I work on AI security: protecting AI systems and using machine learning to stren
 I write about cybersecurity from a CISO's point of view at **[iyadatieh.com](https://iyadatieh.com/)**.
 
 <!-- latest-article:start -->
-**Latest:** [ARTEX: how AI-driven attacks work, and where to stop them](https://iyadatieh.com/posts/artex-ai-driven-attacks/)<br>ARTEX automates familiar attacks at machine speed. Here is how it is built, what attackers do with it, and which controls matter most.
+**Latest:** [The patch window is now measured in days](https://iyadatieh.com/posts/the-patch-window-is-now-measured-in-days/)<br>Attackers now exploit new flaws within days, sometimes before a fix exists. Here is how to decide what to patch first.
 <!-- latest-article:end -->
 
 ## <img src="./assets/bar.svg" height="22" alt=""> Certifications and education
